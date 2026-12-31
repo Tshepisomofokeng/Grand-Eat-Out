@@ -1,0 +1,16 @@
+{
+  "name": "grand-eat-out",
+  "version": "1.0.0",
+  "description": "Grand Eat Out restaurant homepage",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
