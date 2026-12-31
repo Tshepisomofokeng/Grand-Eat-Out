@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#251812">
+  <meta name="description" content="Explore the food, events and hospitality at Grand Eat Out in Tsakane.">
+  <title>Grand Eat Out | Best Food Or Nothing</title>
+  <link rel="icon" type="image/jpeg" href="assets/Grand Eat Out logo.jpg">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Grand Eat Out home">
+      <img class="brand-logo" src="assets/Grand Eat Out logo.jpg" alt="" width="544" height="496">
+      <span class="brand-type">Grand Eat Out<small>Best Food Or Nothing</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#events">Events</a><a href="#hire">Catering</a><a href="#visit">Visit</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="button button-ink header-order" href="https://wa.me/27640382015" target="_blank" rel="noopener noreferrer"><img class="wa-icon" src="assets/whatsapp.svg" alt=""> Order on WhatsApp</a>
+      <button class="nav-toggle" aria-label="Open navigation" aria-controls="mobile-nav" aria-expanded="false"><span data-icon="menu"></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#events">Events</a><a href="#hire">Catering</a><a href="#visit">Visit</a><a href="#contact">Contact</a>
+      <a class="button button-ink" href="https://wa.me/27640382015" target="_blank" rel="noopener noreferrer">Order on WhatsApp <span data-icon="arrow-up-right"></span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker hero-kicker"><span class="rule"></span> Tsakane, Brakpan</p>
+        <h1 id="hero-title"><span>Good Food.</span><span>Good People.</span><span><em>Great Times.</em></span></h1>
+        <p class="hero-description">Welcome to Grand Eat Out, where great food, good company and unforgettable moments come together. Enjoy delicious, affordable meals, flame-grilled favourites, refreshing drinks and a lively atmosphere right here in Tsakane.</p>
+        <div class="hero-actions">
+          <a class="button button-orange" href="#menu">Explore Our Menu <span data-icon="arrow-right"></span></a>
+          <a class="button button-outline" href="https://wa.me/27640382015" target="_blank" rel="noopener noreferrer"><img class="wa-icon" src="assets/whatsapp.svg" alt=""> Order on WhatsApp</a>
+        </div>
+        <a class="hero-visit" href="#visit">Visit Us <span data-icon="arrow-down-right"></span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/feast.jpg" srcset="assets/feast-small.jpg 900w, assets/feast.jpg 1800w" sizes="(max-width: 679px) 100vw, 56vw" alt="A generous spread of flame-grilled meats, vegetables and sauces" fetchpriority="high">
+        <figcaption><span>Grand Eat Out</span> From the grill</figcaption>
+      </figure>
+    </section>
+    <div class="quick-info" aria-label="At a glance">
+      <a href="#visit"><span data-icon="map-pin"></span><span><small>Find us</small><strong>Tsakane, Brakpan</strong></span></a>
+      <a href="#visit"><span data-icon="clock"></span><span><small>Opening hours</small><strong>Open daily</strong></span></a>
+      <a href="#visit"><span data-icon="truck"></span><span><small>Delivery</small><strong>Daily · 10 AM – 7 PM</strong></span></a>
+    </div>
+    <section class="about section-pad" id="about">
+      <div class="section-index"><span>01</span> About us</div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2>Made for the <em>table.</em></h2>
+          <p>Grand Eat Out is a place to gather over affordable food, flame-grilled favourites and refreshing drinks in Tsakane.</p>
+          <p>From a family meal to a platter with friends, come for the food and stay for the company.</p>
+          <a class="line-link" href="#menu">Discover the menu <span data-icon="arrow-right"></span></a>
+        </div>
+        <figure class="about-photo image-frame"><img src="assets/tabletop.jpg" alt="A shared table of grilled dishes" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="food section-pad" id="menu">
+      <div class="section-index"><span>02</span> The menu</div>
+      <div class="section-heading"><h2>Food worth <em>sharing.</em></h2><p>Explore family favourites, grill plates and drinks.</p></div>
+      <div class="featured-food">
+        <button class="feature feature-family" data-item="family">
+          <span class="image-frame"><img src="assets/chicken.jpg" alt="" loading="lazy"></span>
+          <span class="feature-caption"><span><small>Family meals</small><strong>Family Meal</strong></span><span class="feature-price"><b data-price-for="family"></b> <i data-icon="arrow-up-right"></i></span></span>
+        </button>
+        <button class="feature feature-burger" data-item="burger">
+          <span class="image-frame"><img src="assets/burger.jpg" alt="" loading="lazy"></span>
+          <span class="feature-caption"><span><small>Burgers</small><strong>Lamb Burger &amp; Chips</strong></span><span class="feature-price"><b data-price-for="burger"></b> <i data-icon="arrow-up-right"></i></span></span>
+        </button>
+      </div>
+      <div class="menu-browser">
+        <div class="menu-browser-heading"><h3>Explore the menu</h3><p>Prices shown are provisional.</p></div>
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button role="tab" id="tab-all" data-category="all" aria-selected="true" aria-controls="menu-panel">All</button>
+          <button role="tab" id="tab-family" data-category="family" aria-selected="false" aria-controls="menu-panel" tabindex="-1">Family &amp; burgers</button>
+          <button role="tab" id="tab-grill" data-category="grill" aria-selected="false" aria-controls="menu-panel" tabindex="-1">Grill &amp; sharing</button>
+          <button role="tab" id="tab-drinks" data-category="drinks" aria-selected="false" aria-controls="menu-panel" tabindex="-1">Drinks</button>
+        </div>
+        <div id="menu-panel" role="tabpanel" aria-labelledby="tab-all"></div>
+      </div>
+    </section>
+    <section class="gallery section-pad" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-index"><span>03</span> Gallery</div>
+      <div class="section-heading"><h2 id="gallery-title">A closer <em>look.</em></h2><p>From the grill to the drinks table.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-tile image-frame" data-gallery="0"><img src="assets/grill.jpg" alt="BBQ ribs served on a board" loading="lazy"><span>Grill &amp; sharing <i data-icon="arrow-up-right"></i></span></button>
+        <button class="gallery-tile image-frame" data-gallery="1"><img src="assets/cocktails-v2.jpg" alt="An amber cocktail poured over ice" loading="lazy"><span>Drinks &amp; cocktails <i data-icon="arrow-up-right"></i></span></button>
+        <button class="gallery-tile image-frame" data-gallery="2"><img src="assets/tabletop.jpg" alt="A shared table of grilled dishes" loading="lazy"><span>At the table <i data-icon="arrow-up-right"></i></span></button>
+      </div>
+    </section>
+    <section class="events section-pad" id="events">
+      <div class="section-index"><span>04</span> Events &amp; entertainment</div>
+      <div class="events-grid">
+        <div class="events-intro"><h2>Come for the food. <em>Stay for the times.</em></h2><p>Explore themed nights and weekend entertainment at Grand Eat Out.</p></div>
+        <div class="event-list">
+          <article><span class="event-number">01</span><div><h3>Eatery Fridays</h3><p>Friday gatherings and weekend entertainment.</p></div><button class="round-action" data-enquiry="Eatery Fridays" aria-label="Enquire about Eatery Fridays"><span data-icon="arrow-up-right"></span></button></article>
+          <article><span class="event-number">02</span><div><h3>Grand Sundays</h3><p>Sunday get-togethers over food and drinks.</p></div><button class="round-action" data-enquiry="Grand Sundays" aria-label="Enquire about Grand Sundays"><span data-icon="arrow-up-right"></span></button></article>
+          <article><span class="event-number">03</span><div><h3>Themed nights</h3><p>Ask about themed nights and upcoming entertainment.</p></div><button class="round-action" data-enquiry="Themed nights" aria-label="Enquire about themed nights"><span data-icon="arrow-up-right"></span></button></article>
+        </div>
+      </div>
+    </section>
+    <section class="hire section-pad" id="hire">
+      <div class="section-index"><span>05</span> Catering &amp; venue hire</div>
+      <div class="hire-grid">
+      <figure class="image-frame"><img src="assets/table.jpg" alt="Food and drinks shared around a dining table" loading="lazy"></figure>
+        <div><h2>Celebrate <em>together.</em></h2><p>Enquire about catering and venue hire for birthdays, baby showers, corporate events, private gatherings and special occasions.</p>
+          <div class="hire-actions"><button class="button button-ink" data-enquiry="Catering">Enquire about catering <span data-icon="arrow-up-right"></span></button><button class="line-link" data-enquiry="Venue hire">Venue hire <span data-icon="arrow-right"></span></button></div>
+        </div>
+      </div>
+    </section>
+    <section class="facilities section-pad" aria-labelledby="facilities-title">
+      <div class="section-index"><span>06</span> Facilities</div>
+      <h2 id="facilities-title">The little <em>details.</em></h2>
+      <div class="amenities">
+        <div><span data-icon="parking-circle"></span> Free parking</div><div><span data-icon="accessibility"></span> Wheelchair accessibility</div><div><span data-icon="wifi"></span> Free Wi-Fi</div><div><span data-icon="armchair"></span> Indoor seating</div><div><span data-icon="trees"></span> Outdoor seating</div><div><span data-icon="credit-card"></span> Card payments</div><div><span data-icon="smartphone"></span> Mobile payments</div>
+      </div>
+    </section>
+    <section class="visit section-pad" id="visit">
+      <div class="section-index"><span>07</span> Visit us</div>
+      <div class="visit-grid">
+        <div><h2>Find us in <em>Tsakane.</em></h2><p>21675 Rapodile Street, Extension 11,<br>Tsakane, Brakpan, 1550.</p><p class="landmark">Opposite Tsakane Square</p>
+          <a class="line-link" href="https://maps.google.com/?q=21675+Rapodile+Street+Extension+11+Tsakane+Brakpan+1550" target="_blank" rel="noopener noreferrer">Get directions <span data-icon="arrow-up-right"></span></a>
+        </div>
+        <div class="hours"><h3>Opening hours</h3><dl><div><dt>Monday – Thursday</dt><dd>10:00 AM – 8:00 PM</dd></div><div><dt>Friday – Sunday</dt><dd>9:00 AM – 2:00 AM</dd></div><div><dt>Delivery · daily</dt><dd>10:00 AM – 7:00 PM</dd></div></dl></div>
+      </div>
+    </section>
+    <section class="contact section-pad" id="contact">
+      <div class="section-index"><span>08</span> Contact</div>
+      <div class="contact-grid">
+        <div><h2>Get in <em>touch.</em></h2>
+          <a class="contact-link" href="tel:+27640382015"><span data-icon="phone"></span> 064 038 2015</a>
+          <a class="contact-link" href="mailto:grandeatout@gmail.com"><span data-icon="mail"></span> grandeatout@gmail.com</a>
+          <a class="contact-link" href="https://wa.me/27640382015" target="_blank" rel="noopener noreferrer"><img class="wa-icon" src="assets/whatsapp.svg" alt=""> WhatsApp <span data-icon="arrow-up-right"></span></a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <h3>Send an enquiry</h3>
+          <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+          <label>Message<textarea name="message" rows="4" required maxlength="1500"></textarea></label>
+          <button class="button button-ink" type="submit">Submit demo enquiry <span data-icon="arrow-right"></span></button>
+          <p class="form-status" role="status" hidden></p>
+          <small>Demo form. No message is sent or stored.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top"><a class="footer-name" href="#top"><img src="assets/Grand Eat Out logo.jpg" alt="Grand Eat Out home" width="544" height="496"></a><p>Best Food Or Nothing.</p><a class="back-top" href="#top">Back to top <span data-icon="arrow-up"></span></a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Grand Eat Out</span><span>Tsakane, Brakpan</span></div>
+  </footer>
+  <a class="floating-whatsapp" href="https://wa.me/27640382015" target="_blank" rel="noopener noreferrer" aria-label="Contact Grand Eat Out on WhatsApp (opens in a new tab)"><img src="assets/whatsapp.svg" alt="" width="26" height="26"></a>
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-label="Photo gallery">
+    <button class="gallery-close dialog-close" aria-label="Close gallery"><span data-icon="x"></span></button>
+    <img id="gallery-image" alt="">
+    <div class="gallery-controls"><button id="gallery-prev" aria-label="Previous photo"><span data-icon="arrow-right"></span></button><p id="gallery-caption" aria-live="polite"></p><button id="gallery-next" aria-label="Next photo"><span data-icon="arrow-right"></span></button></div>
+  </dialog>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" aria-label="Close dialog"><span data-icon="x"></span></button>
+      <p class="kicker" id="dialog-kicker">Menu</p><h2 id="dialog-title"></h2>
+      <div id="item-detail" hidden><p id="item-description"></p><p id="item-price"></p><a class="button button-ink" id="item-order" target="_blank" rel="noopener noreferrer">Order on WhatsApp <span data-icon="arrow-up-right"></span></a></div>
+      <form id="enquiry-form" hidden>
+        <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+        <label>Preferred date<input name="date" type="date" required></label>
+        <label>Details<textarea name="details" rows="3" required maxlength="1500"></textarea></label>
+        <button class="button button-ink" type="submit">Submit demo enquiry <span data-icon="arrow-right"></span></button>
+        <small>Demo form. No message is sent or stored.</small>
+      </form>
+      <p class="form-status" id="dialog-status" role="status" hidden></p>
+    </div>
+  </dialog>
+</body>
+</html>
